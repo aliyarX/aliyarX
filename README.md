@@ -4,9 +4,7 @@
 	<br>
 </div>
 
-## Hi there 👋
-
-I'm **Ali** — an applied mathematician, quantitative UX researcher, and product builder working across **network science, dynamical systems, statistical experimentation, and ML-driven products**.
+I'm an applied mathematician, quantitative UX researcher, and product builder working across **network science, dynamical systems, statistical experimentation, and ML-driven products**.
 
 - 🔭 **Currently working on:** Quantitative UX research & experimentation at **Mr. Bilit (Atigh Gasht)** (behavioral time-series modeling, funnel/retention analysis, A/B testing), plus self-paced studies in **computational neuroscience** (Neuromatch Academy & EPFL simulation neuroscience).
 - 🌱 **Currently learning:** PyTorch, JAX (Diffrax basics), ODE/SDE solvers, and Bayesian inference.
